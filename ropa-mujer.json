@@ -1,0 +1,262 @@
+[
+  {
+    "id": "OF01",
+    "n": "Vestido Slip Satin",
+    "c": "ofertas",
+    "p": 90000,
+    "op": 180000,
+    "d": "Vestido lencero con 50% de descuento.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["S", "M"]
+  },
+  {
+    "id": "OF02",
+    "n": "Gafas de Sol Retro",
+    "c": "ofertas",
+    "p": 45000,
+    "op": 90000,
+    "d": "Últimas unidades en inventario.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF03",
+    "n": "Camisa Print Floral",
+    "c": "ofertas",
+    "p": 65000,
+    "op": 130000,
+    "d": "Liquidación de temporada pasada.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["M", "L", "XL"]
+  },
+  {
+    "id": "OF04",
+    "n": "Sandalias de Cuña",
+    "c": "ofertas",
+    "p": 80000,
+    "op": 160000,
+    "d": "Comodidad veraniega a mitad de precio.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["36", "37", "38"]
+  },
+  {
+    "id": "OF05",
+    "n": "Reloj Sport Black",
+    "c": "ofertas",
+    "p": 110000,
+    "op": 220000,
+    "d": "Resistente al agua, ideal para exteriores.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF06",
+    "n": "Pantalón Chino Sand",
+    "c": "ofertas",
+    "p": 75000,
+    "op": 150000,
+    "d": "Corte regular, básico de armario.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["30", "32", "34"]
+  },
+  {
+    "id": "OF07",
+    "n": "Bolso Clutch Fiesta",
+    "c": "ofertas",
+    "p": 55000,
+    "op": 110000,
+    "d": "Acabado metalizado con cadena desmontable.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF08",
+    "n": "Suéter V-Neck",
+    "c": "ofertas",
+    "p": 60000,
+    "op": 120000,
+    "d": "Tejido ligero en varios colores.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["S", "M", "L"]
+  },
+  {
+    "id": "OF09",
+    "n": "Tenis Canvas Low",
+    "c": "ofertas",
+    "p": 40000,
+    "op": 80000,
+    "d": "Zapatillas de lona clásicas.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["38", "39", "40"]
+  },
+  {
+    "id": "OF10",
+    "n": "Bufanda Infinita",
+    "c": "ofertas",
+    "p": 25000,
+    "op": 50000,
+    "d": "Tejido circular muy abrigado.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF11",
+    "n": "Vestido Slip (Final Sale)",
+    "c": "ofertas",
+    "p": 85000,
+    "op": 180000,
+    "d": "Remate final de temporada.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["S", "M"]
+  },
+  {
+    "id": "OF12",
+    "n": "Gafas Retro (Blue)",
+    "c": "ofertas",
+    "p": 40000,
+    "op": 90000,
+    "d": "Color azul cristalino en oferta.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF13",
+    "n": "Camisa Print (Slim)",
+    "c": "ofertas",
+    "p": 60000,
+    "op": 130000,
+    "d": "Ajuste entallado con descuento especial.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["M", "L"]
+  },
+  {
+    "id": "OF14",
+    "n": "Sandalias Cuña (Tan)",
+    "c": "ofertas",
+    "p": 70000,
+    "op": 160000,
+    "d": "Color tierra, última oportunidad.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["36", "37"]
+  },
+  {
+    "id": "OF15",
+    "n": "Reloj Sport (Night)",
+    "c": "ofertas",
+    "p": 99000,
+    "op": 220000,
+    "d": "Edición blackout en promoción.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF16",
+    "n": "Pantalón Chino (Grey)",
+    "c": "ofertas",
+    "p": 70000,
+    "op": 150000,
+    "d": "Gris versátil para oficina.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["32", "34"]
+  },
+  {
+    "id": "OF17",
+    "n": "Bolso Clutch (Gold)",
+    "c": "ofertas",
+    "p": 49000,
+    "op": 110000,
+    "d": "Dorado radiante para fiestas.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  },
+  {
+    "id": "OF18",
+    "n": "Suéter V-Neck (Wool)",
+    "c": "ofertas",
+    "p": 55000,
+    "op": 120000,
+    "d": "Mezcla de lana suave.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["M", "L"]
+  },
+  {
+    "id": "OF19",
+    "n": "Tenis Canvas (High)",
+    "c": "ofertas",
+    "p": 35000,
+    "op": 80000,
+    "d": "Versión bota con descuento.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["38", "39"]
+  },
+  {
+    "id": "OF20",
+    "n": "Bufanda (Special Edition)",
+    "c": "ofertas",
+    "p": 20000,
+    "op": 50000,
+    "d": "Liquidación total de inventario.",
+    "i": [
+      "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=800"
+    ],
+    "s": ["Única"]
+  }
+]
